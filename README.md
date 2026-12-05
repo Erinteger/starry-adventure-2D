@@ -13,3 +13,5 @@ Starry Adventure is a very shitty godot platformer
 </ul>
 
 enjoy :333
+
+ps - the repo is also being used to teach my friends git lmao
